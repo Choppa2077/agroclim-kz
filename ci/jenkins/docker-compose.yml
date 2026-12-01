@@ -11,7 +11,7 @@ name: agroclim-ci
 
 services:
   docker:
-    image: docker:29.9.2-dind
+    image: docker:29.10.0-dind
     container_name: agroclim-ci-docker
     privileged: true
     environment:
