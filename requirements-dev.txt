@@ -125,7 +125,7 @@ ruff==0.17.3
     # via agroclim (pyproject.toml)
 secretstorage==3.5.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x' and sys_platform == 'linux'
     # via keyring
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via hatchling
 trove-classifiers==2026.9.21.13
     # via hatchling
