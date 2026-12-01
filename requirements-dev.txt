@@ -62,7 +62,7 @@ more-itertools==11.2.1 ; platform_machine != 'ppc64le' and platform_machine != '
     #   jaraco-functools
 mypy==2.4.1
     # via agroclim (pyproject.toml)
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via mypy
 nh3==0.3.7
     # via readme-renderer
