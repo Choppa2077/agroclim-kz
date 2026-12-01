@@ -1,7 +1,7 @@
 # Jenkins controller for agroclim-kz: Jenkins LTS + plugins + docker CLI + kubectl.
 # Users, credentials and the pipeline job are not clicked together in the UI;
 # they come from casc.yaml (Configuration as Code) when the container starts.
-FROM jenkins/jenkins:2.580.2-lts-jdk21
+FROM jenkins/jenkins:2.580.3-lts-jdk21
 
 USER root
 
